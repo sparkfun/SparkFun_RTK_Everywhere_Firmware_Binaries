@@ -26,5 +26,5 @@ Placeholder,None,None,0,0,0,0,0,none,0,0x00000000
 #
 *,ESP32,ESP32,3,5,0,0,0,soc/esp32/RTK_Everywhere_Firmware_v3_5.bin,3411056,0x3b73d520
 *,SOC,ESP32,3,5,0,0,0,RTK_Everywhere_Firmware_v3_5.bin,3411056,0x3b73d520
-*,ESP32,ESP32,3,6,0,0,1,soc/esp32/RTK_Everywhere_Firmware_RC-Dec_22_2026.bin,3790192,0x6170c34f
-*,SOC,ESP32,3,6,0,0,1,RTK_Everywhere_Firmware_RC-Dec_22_2026.bin,3790192,0x6170c34f
+*,ESP32,ESP32,3,6,0,0,1,soc/esp32/RTK_Everywhere_Firmware_RC-Dec_22_2026.bin,3790512,0xfd13d06b
+*,SOC,ESP32,3,6,0,0,1,RTK_Everywhere_Firmware_RC-Dec_22_2026.bin,3790512,0xfd13d06b
